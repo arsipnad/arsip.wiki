@@ -23,9 +23,9 @@ Hal ini berbeda dengan _avant-garde_, yang bila merujuk pada bahasan sebelumnya,
 Tentu dalam tahap ini, penulis belum mampu untuk memisahkan mana seni picisan dengan mana seni yang sejati sebab hal tersebut membutuhkan pemahaman yang lebih mendalam. Memaksakan untuk melakukannya hanya akan menjadi kesewenang-wenangan estetik saja. Akan tetapi, apa yang penulis yakini adalah bahwa seni yang sejati mampu menjadi ujung tombak untuk merobek realitas yang membelenggu, realitas yang mengungkung kita dalam kesengsaraan yang “diburamkan”. Seni memiliki kekuatan itu, seni memiliki daya tahan, daya berontak, dan sekaligus keindahan yang mencengangkan ketika ia berhasil memelihara subjektivitas serta idealismenya. Dengan itu, kita mengingat kembali apa yang dikatakan oleh Tan Malaka: bahwa kemewahan terakhir yang dimiliki, adalah idealisme.
 
 ________________________________________
-Referensi:
-1. Adorno, T. W., with Max Horkheimer. Dialectic of Enlightenment. Trans. Edmund Jephcott. Stanford: Stanford UP, 2002.
-2. Walter Benjamin (1936), “The Work of Art in the Age of Mechanical Reproduction”
-3. Theodor W. Adorno (1963), “Culture Industry Reconsidered”
-4. Robb, John (5 November 2005). “The birth of punk”. The Independent (London).
-5. Clement Greenberg (1939), “Avant-garde and Kitsch”
+> Referensi:
+> 1. Adorno, T. W., with Max Horkheimer. Dialectic of Enlightenment. Trans. Edmund Jephcott. Stanford: Stanford UP, 2002.
+> 2. Walter Benjamin (1936), “The Work of Art in the Age of Mechanical Reproduction”
+> 3. Theodor W. Adorno (1963), “Culture Industry Reconsidered”
+> 4. Robb, John (5 November 2005). “The birth of punk”. The Independent (London).
+> 5. Clement Greenberg (1939), “Avant-garde and Kitsch”
